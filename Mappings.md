@@ -53,11 +53,13 @@ Between 2 concepts that have the same CUI (_Concept Unique Identifiers_). The CU
     * Name, source, relation, comment, date, creator...
 
 * Link between the class URI and the RestBackupMapping
+
 For instance: `<http://purl.bioontology.org/ontology/STY/T071> <http://data.bioontology.org/metadata/def/mappingRest> <http://data.bioontology.org/rest_backup_mappings/8068efe0-d4af-0133-0923-525400037747>`
 
 
 * LinkedData::Models::**MappingCount**
-Just to store the number of mappings between 2 ontologies or for 1 ontology
+
+To store the number of mappings between 2 ontologies or for 1 ontology
 
 
 ### Retrieving mappings
