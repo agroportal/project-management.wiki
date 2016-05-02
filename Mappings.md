@@ -1,6 +1,3 @@
-
-# How mappings works
-
 ## Different kinds of mappings
 
 ### RestBackupMapping
@@ -19,6 +16,10 @@ Between 2 concepts that have the same preferred name (comparison done after simp
 
 Between 2 concepts that have the same CUI (_Concept Unique Identifiers_). The CUI is an unique identifier used by [UMLS](https://www.nlm.nih.gov/research/umls/new_users/online_learning/Meta_005.html). Those mappings are not hard stored, they are generated on-the-fly.
 
+
+## Mappings representation in the 4store
+
+![Mappings representation](https://github.com/agroportal/documentation/blob/master/graphml/4store_bioportal_mappings_architecture.svg)
 
 
 ## In the code
