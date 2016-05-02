@@ -19,6 +19,10 @@ Between 2 concepts that have the same CUI (_Concept Unique Identifiers_). The CU
 
 ## Mappings representation in the 4store
 
+Relations used to get mappings are in red
+
+Addition made to be able to add Mappings from outside of the BioPortal are in green. 
+
 ![Mappings representation](https://github.com/agroportal/documentation/blob/master/images/4store_bioportal_mappings_architecture.png)
 
 [Full size SVG](https://github.com/agroportal/documentation/blob/master/svg/4store_bioportal_mappings_architecture.svg)
