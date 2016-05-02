@@ -1,1 +1,1 @@
-Installation of the VA
+Installation of the Virtual Appliance (in construction)
