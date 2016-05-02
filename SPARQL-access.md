@@ -1,0 +1,1 @@
+This page contains all the information for accessing AgroPortal's SPARQL endpoint
