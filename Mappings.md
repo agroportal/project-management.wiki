@@ -160,7 +160,7 @@ FILTER (#{procs})
 ```
 
 
-### Be carefull: the mapping object is fragmented
+### Be careful: the mapping object is fragmented
 
 To delete a mapping:
 
