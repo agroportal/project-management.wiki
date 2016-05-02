@@ -19,7 +19,7 @@ Between 2 concepts that have the same CUI (_Concept Unique Identifiers_). The CU
 
 ## Mappings representation in the 4store
 
-![Mappings representation](https://github.com/agroportal/documentation/blob/master/graphml/4store_bioportal_mappings_architecture.svg)
+![Mappings representation](https://github.com/agroportal/documentation/blob/master/images/4store_bioportal_mappings_architecture.png)
 
 
 ## In the code
