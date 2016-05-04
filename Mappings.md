@@ -35,6 +35,10 @@
 * **RestBackupMapping**: point to the URI of a RestBackupMapping (mapping materialized in the triple store)
 `<http://purl.obolibrary.org/obo/UBERON_0000479> <http://data.bioontology.org/metadata/def/mappingRest> <http://data.bioontology.org/rest_backup_mappings/fd709e40-fcab-0132-77e3-525400026749>`
 
+Note that 2 triples are actually stored : 
+
+`<http://purl.org/biotop/biotop.owl#Tissue> <http://data.bioontology.org/metadata/def/mappingRest> <http://data.bioontology.org/rest_backup_mappings/fd709e40-fcab-0132-77e3-525400026749>`
+
 REST call: http://data.agroportal.lirmm.fr/mappings/fd709e40-fcab-0132-77e3-525400026749
 
 ### Manual mappings are composed of
