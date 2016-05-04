@@ -36,11 +36,12 @@
 `<http://purl.obolibrary.org/obo/UBERON_0000479> <http://data.bioontology.org/metadata/def/mappingRest> <http://data.bioontology.org/rest_backup_mappings/fd709e40-fcab-0132-77e3-525400026749>` <BR>
 Note that 2 triples are actually stored : `<http://purl.org/biotop/biotop.owl#Tissue> <http://data.bioontology.org/metadata/def/mappingRest> <http://data.bioontology.org/rest_backup_mappings/fd709e40-fcab-0132-77e3-525400026749>`
 <BR>
-REST call: http://data.agroportal.lirmm.fr/mappings/fd709e40-fcab-0132-77e3-525400026749
+<BR>
+The URI of the RestBackupMapping is not actually dereferenced, the corresponding REST call to get the mapping is: http://data.agroportal.lirmm.fr/mappings/fd709e40-fcab-0132-77e3-525400026749
 
-### Manual mappings are composed of
+### Composition of uploaded mappings
 
-* LinkedData::Models::**RestBackupMapping**
+    * LinkedData::Models::**RestBackupMapping**
     * uuid (unique id)
     * Class URNs
     * Mapping Process (see below)
