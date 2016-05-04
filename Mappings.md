@@ -162,7 +162,7 @@ FILTER (#{procs})
 
 ### Deleting a mapping
 
-Be careful: the mapping object is fragmented
+Be careful, the mapping object is fragmented, therefore each fragment needs to be deleted.
 
 * Delete the MappingProcess
 * Delete the link between the mapped class URI and the RestBackupMapping (directly using a sparql_update_client... So not using the models)
@@ -176,3 +176,9 @@ classes.each do |class|
       Goo.sparql_update_client.delete_data(graph_delete, graph: submission.id)
 end
 ```
+
+## AgroPortal specific implementation
+
+To store inter-portal (between AgroPortal and another BioPortal appliance) and external mappings (between AgroPortal and any external class URI), we have implemented a few changes.
+
+As of now, please refer to Section 6.9 of http://www.lirmm.fr/~jonquet/publications/documents/Article_WIMS2016_Reconciliation_Annane.pdf
