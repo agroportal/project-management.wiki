@@ -1,3 +1,5 @@
+This page describes the representation of mappings in AgroPortal. To manipulate mappings through the API, refer to the page https://github.com/agroportal/documentation/wiki/Administration
+
 ## Different types of mappings
 
 ###Mappings uploaded (and stored within the portal)
