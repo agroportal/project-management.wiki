@@ -39,11 +39,11 @@
 Note that 2 triples are actually stored : `<http://purl.org/biotop/biotop.owl#Tissue> <http://data.bioontology.org/metadata/def/mappingRest> <http://data.bioontology.org/rest_backup_mappings/fd709e40-fcab-0132-77e3-525400026749>`
 <BR>
 <BR>
-The URI of the RestBackupMapping is not actually dereferenced, the corresponding REST call to get the mapping is: http://data.agroportal.lirmm.fr/mappings/fd709e40-fcab-0132-77e3-525400026749
+The URI of the RestBackupMapping is not actually de-referenced byt the API, the corresponding REST call to get the mapping is: http://data.agroportal.lirmm.fr/mappings/fd709e40-fcab-0132-77e3-525400026749
 74"`
 <BR>
 <BR>
-Generated mappings can be retrieved by the API, through the class they are attached but they do not have an id
+Generated mappings can be retrieved by the API, through the class they are attached but they do not have an id, for instance :
 http://data.agroportal.lirmm.fr/ontologies/CO_125/classes/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCO_125_0000002/mappings
 
 ### Models used in the code
