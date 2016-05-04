@@ -33,7 +33,9 @@
 `<http://purl.lirmm.fr/ontology/MSHFRE/D011537> <http://bioportal.bioontology.org/ontologies/umls/cui> "C0033774"`
 
 * **RestBackupMapping**: point to the URI of a RestBackupMapping (mapping materialized in the triple store)
-`<http://purl.bioontology.org/ontology/STY/T071> <http://data.bioontology.org/metadata/def/mappingRest> <http://data.bioontology.org/rest_backup_mappings/d5717dc0-74d7-0133-187d-525400037747>`
+`<http://purl.obolibrary.org/obo/UBERON_0000479> <http://data.bioontology.org/metadata/def/mappingRest> <http://data.bioontology.org/rest_backup_mappings/fd709e40-fcab-0132-77e3-525400026749>`
+
+REST call: http://data.agroportal.lirmm.fr/mappings/fd709e40-fcab-0132-77e3-525400026749
 
 ### Manual mappings are composed of
 
