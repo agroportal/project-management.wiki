@@ -1,21 +1,16 @@
-## Different kinds of mappings
+## Different types of mappings
 
-### RestBackupMapping
+###Mappings uploaded (and stored within the portal)
 
-A mapping added by a user using the REST API (or the UI, which is calling the API to create it). Those mappings are the only mapping relations to be hard stored on the triplestore.
+* **RestBackupMapping** - A mapping added by a user using the REST API (or the UI, which is calling the API to create it). Those mappings are the only mapping relations to be hard stored (materialized) into the triplestore.
 
-### SameURI
+###Mappings created (automatically by the portal)
 
-Between 2 concepts that have the same URI. Those mappings are not hard stored, they are generated on-the-fly.
+* **SameURI** - Created between 2 concepts with the same URI. Those mappings are not hard stored, they are generated on-the-fly.
 
-### LOOM
+* **LOOM** - Lexical mappings created between 2 concepts with very similar labels (preferred name). Comparison done after processing the label: removing accents, spaces and special characters. Those mappings are not hard stored, they are generated on-the-fly.
 
-Between 2 concepts that have the same preferred name (comparison done after simplifying the string: removing accents, spaces and special characters). Those mappings are not hard stored, they are generated on-the-fly.
-
-### CUI
-
-Between 2 concepts that have the same CUI (_Concept Unique Identifiers_). The CUI is an unique identifier used by [UMLS](https://www.nlm.nih.gov/research/umls/new_users/online_learning/Meta_005.html). Those mappings are not hard stored, they are generated on-the-fly.
-
+* **CUI** - Created between 2 concepts that have the same CUI (_Concept Unique Identifiers_). The CUI is an unique identifier used by [UMLS](https://www.nlm.nih.gov/research/umls/new_users/online_learning/Meta_005.html). Those mappings are not hard stored, they are generated on-the-fly.
 
 ## Mappings representation in the 4store
 
