@@ -23,6 +23,8 @@
 
 ### Examples of mapping representation
 
+(Remark: the triple store still use the purl.bioontology.org domain, although this is the AgroPortal triple store. This might change one day)
+
 * **SameURI**: point to the subject URI
 `<http://purl.bioontology.org/ontology/STY/T071> <http://data.bioontology.org/metadata/def/mappingSameURI> <http://purl.bioontology.org/ontology/STY/T071> .`
 
@@ -39,9 +41,9 @@ Note that 2 triples are actually stored : `<http://purl.org/biotop/biotop.owl#Ti
 <BR>
 The URI of the RestBackupMapping is not actually dereferenced, the corresponding REST call to get the mapping is: http://data.agroportal.lirmm.fr/mappings/fd709e40-fcab-0132-77e3-525400026749
 
-### Composition of uploaded mappings
+### Models used in the code
 
-    * LinkedData::Models::**RestBackupMapping**
+* LinkedData::Models::**RestBackupMapping**
     * uuid (unique id)
     * Class URNs
     * Mapping Process (see below)
@@ -49,25 +51,19 @@ The URI of the RestBackupMapping is not actually dereferenced, the corresponding
 * LinkedData::Models::**MappingProcess**
     * Name, source, relation, comment, date, creator...
 
-* Link between the class URI and the RestBackupMapping
-
-For instance: `<http://purl.bioontology.org/ontology/STY/T071> <http://data.bioontology.org/metadata/def/mappingRest> <http://data.bioontology.org/rest_backup_mappings/8068efe0-d4af-0133-0923-525400037747>`
-
-
 * LinkedData::Models::**MappingCount**
 
-To store the number of mappings between 2 ontologies or for 1 ontology
+Used to store the number of mappings between 2 ontologies or for 1 ontology
 
-
-### Retrieving mappings
+### Retrieving mappings from triple store
 
 See `self.mappings_ontologies` in ontologies_linked_data/mappings/mappings.rb:
 https://github.com/ncbo/ontologies_linked_data/blob/master/lib/ontologies_linked_data/mappings/mappings.rb#L159
 
-There is one SPARQL query to get all mappings directly from 4store
+There is one SPARQL query to get all mappings directly from the triple store
 
-* ?s1 can be replaced by a class URI to get all the mappings from this particular class
-* ?g can be replaced by a submission graph (if we want to see mappings between 2 specific ontologies) 
+* ?s1 may be replaced by a class URI to get all the mappings from this particular class
+* ?g may be replaced by a submission graph (in order to get mappings between 2 specific ontologies) 
 
 ```sql
 SELECT DISTINCT ?s1 ?s2  ?source ?o
@@ -119,8 +115,7 @@ FILTER ((?s1 != ?s2) || (?source = 'SAME_URI'))
 } OFFSET 0 LIMIT 50
 ```
 
-After mappings have been retrieved they are represented using **LinkedData::Models::Mapping**. But it is not hard stored on the triplestore.
-
+After mappings have been retrieved they are represented using **LinkedData::Models::Mapping**. But it is not hard stored on the triplestore. Such examples of mappings are available above.
 
 ### Retrieving Recent mappings
 
@@ -158,10 +153,9 @@ FILTER (#{procs})
 }
 ```
 
+### Deleting a mapping
 
-### Be careful: the mapping object is fragmented
-
-To delete a mapping:
+Be careful: the mapping object is fragmented
 
 * Delete the MappingProcess
 * Delete the link between the mapped class URI and the RestBackupMapping (directly using a sparql_update_client... So not using the models)
