@@ -12,10 +12,10 @@
 
 * **CUI** - Created between 2 concepts that have the same CUI (_Concept Unique Identifiers_). The CUI is an unique identifier used by [UMLS](https://www.nlm.nih.gov/research/umls/new_users/online_learning/Meta_005.html). Those mappings are not hard stored, they are generated on-the-fly.
 
-## Mappings representation in the 4store
+## Internal mappings representation in the triple store
 
 * Relations used to get mappings are in red
-* Addition made to be able to add Mappings from outside of the BioPortal are in green. 
+* Modicication to store interportal and external mappings (i.e., mappings with only one concept in AgroPortal) are in green. 
 
 ![Mappings representation](https://github.com/agroportal/documentation/blob/master/images/4store_bioportal_mappings_architecture.png)
 
