@@ -10,7 +10,9 @@ To test the different projects we are using Docker (it allows us to run the prog
 
 ## Deploy it
 
-Put the [docker-compose.yml](https://github.com/agroportal/documentation/blob/master/tests/docker-compose.yml) in a directory and run `docker-compose up` in this directory
+* Put the [docker-compose.yml](https://github.com/agroportal/documentation/blob/master/tests/docker-compose.yml) in a directory
+* Run `docker-compose up` in this directory
+* The 6 containers used for testing should now be running
 
 # Details of the environments
 
