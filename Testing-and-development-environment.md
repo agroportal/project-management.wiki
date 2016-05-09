@@ -14,6 +14,28 @@ To test the different projects we are using Docker (it allows us to run the prog
 * Run `docker-compose up` in this directory
 * The 6 containers used for testing should now be running
 
+
+# Config files for testing
+
+## ontologies_linked_data
+
+```ruby
+LinkedData.config do |config|
+  config.repository_folder  = "/srv/test_bioportal/repository"
+
+  config.goo_host           = "localhost"
+  config.goo_port           = 9000
+
+  config.search_server_url  = "http://localhost:8983/solr/core2"
+  config.enable_security   = false
+
+  config.goo_redis_host     = "localhost"
+  config.goo_redis_port     = 6381
+  config.http_redis_host    = "localhost"
+  config.http_redis_port    = 6380
+end
+```
+
 # Details of the environments
 
 To run BioPortal tests we need to run special versions of some softwares:
