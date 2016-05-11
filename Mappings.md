@@ -189,5 +189,29 @@ To represent those Interportal and External mappings we created 2 new models: Ex
 
 Those models are created using the string "class_urns" points to. We parse this string that contains the Portal the mapping came from, the ontology acronym/URI and the class URI.
 
-Example of a class with an External and Interportal Mapping:
+* Example of a class with an External and Interportal Mapping:
 http://data.agroportal.lirmm.fr/ontologies/CO_715/classes/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCO_715_0000165/mappings
+
+* JSON to create an interportal mapping
+```json
+{
+  "creator" : "admin",
+  "relation" : ["http://www.w3.org/2004/02/skos/core#exactMatch", "http://purl.org/linguistics/gold/translation"],
+  "comment" : "Mapping to event in NCBO BioPortal",
+  "classes" : { "http://purl.bioontology.org/ontology/STY/T071": "STY" ,
+    "http://neurolog.unice.fr/ontoneurolog/v3.0/dolce-particular.owl#event": "ncbo:OntoVIP"
+  }
+}
+```
+
+* JSON to create an external mapping
+```json
+{
+  "creator" : "admin",
+  "relation" : ["http://www.w3.org/2004/02/skos/core#exactMatch", "http://purl.org/linguistics/gold/translation"],
+  "comment" : "Mapping to the event class of the event ontology",
+  "classes" : { "http://purl.bioontology.org/ontology/STY/T071": "STY",
+    "http://purl.org/NET/c4dm/event.owl#Event": "ext:http://purl.org/NET/c4dm/event.owl"
+  }
+}
+```
