@@ -188,3 +188,6 @@ As of now, please refer to Section 6.9 of http://www.lirmm.fr/~jonquet/publicati
 To represent those Interportal and External mappings we created 2 new models: ExternalClass and InterportalClass that are used to modelize the mapping classes to represent them in the API.
 
 Those models are created using the string "class_urns" points to. We parse this string that contains the Portal the mapping came from, the ontology acronym/URI and the class URI.
+
+Example of a class with an External and Interportal Mapping:
+http://data.agroportal.lirmm.fr/ontologies/CO_715/classes/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCO_715_0000165/mappings
