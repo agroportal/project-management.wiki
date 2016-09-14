@@ -1,16 +1,16 @@
 # # Release 1.0 beta - July 2015
-Title: AgroPortal 1.0 beta released - a portal for ontology in agronomy and plant sciences
+**AgroPortal 1.0 beta released - a portal for ontology in agronomy and plant sciences**
 
 We are pleased to announce the first release of the AgroPortal: http://agroportal.lirmm.fr/
 
 AgroPortal is an ontology repository dedicated to the agronomic and plant domains. The platform reuses the NCBO BioPortal infrastructure and customizes it. As of today, it includes 38 ontologies which come mainly from external users, NCBO BioPortal, or driving agronomic use-cases including :
-1. 1. 1. IBC Rice Genomics & AgroLD project: rice data integration & linked RDF data from a variety of plant resources and ontologies (contact: P. Larmande)
-1. 1. 1. RDA Wheat Data Interoperability working group: a common framework for describing, representing, linking and publishing wheat data with respect to open standards (contact: E. Dzalé-Yeumo)
-1. 1. 1. INRA Linked Open Vocabularies: vocabularies produced or co-produced by INRA scientists (contacts: E. Dzalé-Yeumo & S. Aubin)
-1. 1. 1. The Crop Ontology project: a set of ontologies developed to compile validated concepts/relations on anatomy, structure and phenotype of Crops. (contacts: E. Arnaud & M-A. Laporte)
+1. IBC Rice Genomics & AgroLD project: rice data integration & linked RDF data from a variety of plant resources and ontologies (contact: P. Larmande)
+2. RDA Wheat Data Interoperability working group: a common framework for describing, representing, linking and publishing wheat data with respect to open standards (contact: E. Dzalé-Yeumo)
+3. INRA Linked Open Vocabularies: vocabularies produced or co-produced by INRA scientists (contacts: E. Dzalé-Yeumo & S. Aubin)
+4. The Crop Ontology project: a set of ontologies developed to compile validated concepts/relations on anatomy, structure and phenotype of Crops. (contacts: E. Arnaud & M-A. Laporte)
 
 As the original BioPortal the platform enables to:
-* * * Store ontology metadata
+* * Store ontology metadata
 * * * Search within ontologies
 * * * Store and retrieve mappings between ontologies
 * * * Visualize ontology content
