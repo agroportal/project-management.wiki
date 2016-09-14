@@ -35,7 +35,9 @@ The  main objective of the AgroPortal project is to enable straightforward use o
 AgroPortal is the result of a collaboration between: LIRMM, INRA, IRD, Bioversity International, CIRAD and of course the National Center for Biomedical Ontologies (NCBO) @ Stanford Univ. The project acknowledge the support of: French ANR, Univ. of Montpellier, CNRS, IBC of Montpellier, NUMEV.
 
 Please, refer to the project with: 
-Clement Jonquet, Esther Dzalé-Yeumo, Elizabeth Arnaud & Pierre Larmande. AgroPortal : a proposition for ontology-based services in the agronomic domain, In 3ème atelier INtégration de sources/masses de données hétérogènes et Ontologies, dans le domaine des sciences du VIVant et de l’Environnement, IN-OVIVE'15. Rennes, France, June 2015. pp. 5. http://www.lirmm.fr/~jonquet/publications/documents/Article_InOvive2015_AgroPortal.pdf
+
+_Clement Jonquet, Esther Dzalé-Yeumo, Elizabeth Arnaud & Pierre Larmande. AgroPortal : a proposition for ontology-based services in the agronomic domain, In 3ème atelier INtégration de sources/masses de données hétérogènes et Ontologies, dans le domaine des sciences du VIVant et de l’Environnement, IN-OVIVE'15. Rennes, France, June 2015. pp. 5. _
+http://www.lirmm.fr/~jonquet/publications/documents/Article_InOvive2015_AgroPortal.pdf
 
 Please try out or contact us at agroportal-support@lirmm.fr 
 
