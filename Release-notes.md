@@ -1,4 +1,6 @@
 # Release 1.0 beta - July 2015
+### Release 1.0 announced in January 2016.
+
 **AgroPortal 1.0 beta released - a portal for ontology in agronomy and plant sciences**
 
 We are pleased to announce the first release of the AgroPortal: http://agroportal.lirmm.fr/
@@ -45,5 +47,5 @@ Information: AgroPortal was presented at the PAG meeting in San Diego January 9t
 
 # Release 1.1 - December 2016
 
-Silent released (feature included in 1.2).
+Silent release (features included in 1.2).
 
