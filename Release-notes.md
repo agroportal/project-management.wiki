@@ -42,3 +42,8 @@ http://www.lirmm.fr/~jonquet/publications/documents/Article_InOvive2015_AgroPort
 Please try out or contact us at agroportal-support@lirmm.fr 
 
 Information: AgroPortal was presented at the PAG meeting in San Diego January 9th and 11th (https://pag.confex.com/pag/xxiv/meetingapp.cgi/Paper/21605). 
+
+# Release 1.1 - December 2016
+
+Silent released (feature included in 1.2).
+
