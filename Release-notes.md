@@ -65,9 +65,8 @@ Among the new content of this release we include:
 
 Among the new feature of this release (and 2.1) we include:
 * **Interportal mappings**: between an ontology within AgroPortal and an ontology in another portal appliance (typically the NCBO BioPortal itself). 
-** **External mappings**: between an ontology within AgroPortal and any other  ontology/vocabulary  for which URIs are available.
-** For instance: http://agroportal.lirmm.fr/ontologies/CO_715?p=classes&conceptid=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCO_715_0000165#mappings
-* M**ultiple relation mappings** i.e., the possibility to tag a mapping with multiple semantic web properties such as skos:exactMatch, gold:translation, etc.
+* **External mappings**: between an ontology within AgroPortal and any other  ontology/vocabulary  for which URIs are available. For instance: http://agroportal.lirmm.fr/ontologies/CO_715?p=classes&conceptid=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCO_715_0000165#mappings
+* **Multiple relation mappings** i.e., the possibility to tag a mapping with multiple semantic web properties such as skos:exactMatch, gold:translation, etc.
 * **Annotations scoring** Annotations returned by the AgroPortal Annotator are now scored based (mainly) on frequencies. See [PDF] for details.
 * Annotation **RDF outputs using the Annotation Ontology**. See [PDF] for details.
 * A **new model for ontology metadata**. We have reviewed 350 properties from the most standard and relevant vocabularies out-there (21 totals) to describe metadata for ontologies (such as Dublin Core, OMV, DCAT, VOID, etc.) and selected 124 properties implemented in AgroPortal. Now, when an ontology is uploaded, metadata is directly extracted from the original file and used to populate the model. The current metadata appears on each ontology page e.g., http://agroportal.lirmm.fr/ontologies/BIOREFINERY. We are currently working on adding metadata to current ontologies and new visualization inside the portal. This work is still in progress if interested contact me.
