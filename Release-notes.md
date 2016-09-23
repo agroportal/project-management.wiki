@@ -64,8 +64,8 @@ Among the new content of this release we include:
 **http://crop.agroportal.lirmm.fr/ allows to see/use only the ontologies developped within the Crop Ontology project.
 
 Among the new feature of this release (and 2.1) we include:
-
 * We have enabled the storing of:
+
 ** **Interportal mappings**: between an ontology within AgroPortal and an ontology in another portal appliance (typically the NCBO BioPortal itself). 
 ** **External mappings**: between an ontology within AgroPortal and any other  ontology/vocabulary  for which URIs are available.
 ** For instance: http://agroportal.lirmm.fr/ontologies/CO_715?p=classes&conceptid=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCO_715_0000165#mappings
