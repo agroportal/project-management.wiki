@@ -1,0 +1,1 @@
+This page described how AgroPortal handles metadata.
