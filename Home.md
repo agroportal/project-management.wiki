@@ -2,19 +2,19 @@ Welcome to AgroPortal documentation wiki.
 
 There are multiple sources for documentation :
 
-* Les README de chaque projets de https://github.com/sifrproject
-* La documentation d'AgroPortal : https://github.com/agroportal/documentation/wiki
-* La documentation de l'API : http://data.bioportal.lirmm.fr/documentation qui correspond principalement à la documentation fournie par le NCBO BioPortal
-* Les Releases notes : https://github.com/sifrproject/bioportal_web_ui/wiki/SIFR-BioPortal-release-notes
-* Les papiers mentionnés à la fin des Release notes
-* Le wiki du NCBO : https://www.bioontology.org/wiki/index.php/Main_Page
+* READMEs from each projects: https://github.com/agroportal
+* AgroPortal documentation: https://github.com/agroportal/documentation/wiki
+* API documentation: http://data.bioportal.lirmm.fr/documentation (the original documentation from the NCBO BioPortal)
+* Releases notes : https://github.com/agroportal/documentation/wiki/Release-notes
+* Papers cited at the end of Release notes
+* NCBO's wiki : https://www.bioontology.org/wiki/index.php/Main_Page
 
-Les URLs a utiliser :
-* L'interface utilsateur: http://bioportal.lirmm.fr/
-* L'API REST: http://data.bioportal.lirmm.fr
-* L'API REST du proxy (qui permet d'accéder aux nouvelles fonctionalités aisni qu'au NCBO Annotator +):
-http://services.bioportal.lirmm.fr 
-* Le SPARQL endpoint: http://sparql.bioportal.lirmm.fr/test/
+URLs to use:
+* UI: http://agroportal.lirmm.fr/
+* REST API: http://data.agroportal.lirmm.fr
+* Proxy REST API (which allows to use new Annotator features as well as the NCBO Annotator +):
+http://services.agroportal.lirmm.fr 
+* SPARQL endpoint: http://sparql.agroportal.lirmm.fr/test/
 
 # Notes
 To convert documentation from Mardown format to MediaWiki format: [pandoc.org](http://pandoc.org/try/)
