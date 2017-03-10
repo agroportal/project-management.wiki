@@ -4,7 +4,7 @@ There are multiple sources for documentation :
 
 * READMEs from each projects: https://github.com/agroportal
 * AgroPortal documentation: https://github.com/agroportal/documentation/wiki
-* API documentation: http://data.bioportal.lirmm.fr/documentation (the original documentation from the NCBO BioPortal)
+* API documentation: http://data.agroportal.lirmm.fr/documentation (the original documentation from the NCBO BioPortal)
 * Releases notes : https://github.com/agroportal/documentation/wiki/Release-notes
 * Papers cited at the end of Release notes
 * NCBO's wiki : https://www.bioontology.org/wiki/index.php/Main_Page
