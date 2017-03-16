@@ -1,4 +1,4 @@
-While not being (yet!) the Facebook for ontologies, the Agroportal features a few “community features” :
+While not being (yet!) the Facebook for ontologies, AgroPortal features a few “community features” :
 
 * **Projects related to ontologies**: http://agroportal.lirmm.fr/projects . That is important to see which ontologies are actually used and eventually sort the ontologies “per number of projects” in the Browse page.
 * **Ontology reviews**: for each ontology a review can be written by a logged in user from the ontology “Summary” page. It helps keep track of the quality.
