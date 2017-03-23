@@ -2,7 +2,8 @@ We have implemeted significant changes (compare to the NCBO BioPortal) in terms 
 This is published only in French for now:
 http://www.lirmm.fr/~jonquet/publications/documents/Article_JFO2016_metadata_AgroPortal.pdf
 
-We have implemented a new metadata model to support better descriptions of ontologies and their relations with respect of the standards metadata vocabularies used in the semantic web community. We have reviewed the most standard and relevant vocabularies out-there to describe metadata for ontologies (such as: Dublin Core, VoID, Ontology Metadata Vocabulary, Data Catalog Vocabulary, etc.) [cf. https://github.com/agroportal/documentation/tree/master/metadata]. We then grouped those properties into a unified and simplified model of 124 properties that includes the 45 properties originally offered by the NCBO BioPortal and describe all the new properties with standard vocabularies. 
+We have implemented a new metadata model to support better descriptions of ontologies and their relations with respect of the standards metadata vocabularies used in the semantic web community. We have reviewed the most standard and relevant vocabularies out-there to describe metadata for ontologies (such as: Dublin Core, VoID, Ontology Metadata Vocabulary, Data Catalog Vocabulary, etc.) cf. https://github.com/agroportal/documentation/tree/master/metadata.
+We then grouped those properties into a unified and simplified model of 124 properties that includes the 45 properties originally offered by the NCBO BioPortal and describe all the new properties with standard vocabularies. 
 We have now for instance a model to capture which kind of knowledge organization source the file uploaded to the portal is (e.g., thesaurus, ontology, taxonomy, terminology, etc.).
 
 This has resulted in three important new features for AgroPortal:
