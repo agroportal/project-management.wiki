@@ -16,3 +16,7 @@ Most of the 124 properties of the model will be extracted out from 350 potential
 * Our goal is to facilitate the comprehension of the agronomical ontology landscape by displaying diagrams and charts about all the ontologies on the portal (average metrics, most used tools, leading contributors & organization, etc.). We are working on a new AgroPortal page that will display metadata “by property” (as opposed as “by ontology”). 
 
 * After an ontology is uploaded, while we often edit ourselves ontology descriptions, we ask the ontology developers to validate our edits and complete them. See for instance: http://agroportal.lirmm.fr/ontologies/PR
+
+* Mid-term, we will develop a "Get my metadata back" feature that will enable someone to export the metadata of an ontology in any OWL syntax, to copy passte it in the original ontology file.
+
+* We are currently working in generalizing this work on ontology metadata to develop an Application Profile and an ontology for metadata: https://github.com/sifrproject/MOD-Ontology
