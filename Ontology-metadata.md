@@ -1,4 +1,4 @@
-We have implemeted significant changes (compare to the NCBO BioPortal) in terms of ontology metadata.
+We have implemented significant changes (compare to the NCBO BioPortal) in terms of ontology metadata.
 This is published only in French for now:
 http://www.lirmm.fr/~jonquet/publications/documents/Article_JFO2016_metadata_AgroPortal.pdf
 
