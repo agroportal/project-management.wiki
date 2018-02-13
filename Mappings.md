@@ -19,7 +19,7 @@ This page describes the representation of mappings in AgroPortal. To manipulate 
 * Relations used to get mappings are in red
 * Modicication to store interportal and external mappings (i.e., mappings with only one concept in AgroPortal) are in green. 
 
-![Mappings representation](https://github.com/agroportal/documentation/blob/master/images/4store_bioportal_mappings_architecture.png)
+[Mappings representation]https://github.com/agroportal/documentation/blob/master/diagrams/png/4store_bioportal_mappings_architecture.png 
 
 [Full size SVG](https://github.com/agroportal/documentation/blob/master/svg/4store_bioportal_mappings_architecture.svg)
 
