@@ -183,8 +183,7 @@ To store inter-portal (between AgroPortal and another BioPortal appliance) and e
 
 As of now, please refer to Section 6.9 of http://www.lirmm.fr/~jonquet/publications/documents/Article_WIMS2016_Reconciliation_Annane.pdf
 
-![Mappings representation with interportal and external mappings]
-(https://github.com/agroportal/documentation/blob/master/diagrams/png/4store_bioportal_mappings_architecture_with_external.png)
+![Mappings representation with interportal and external mappings](https://github.com/agroportal/documentation/blob/master/diagrams/png/4store_bioportal_mappings_architecture_with_external.png)
 
 [Full screen diagram](https://raw.githubusercontent.com/agroportal/documentation/master/diagrams/png/4store_bioportal_mappings_architecture_with_external.png)
 
