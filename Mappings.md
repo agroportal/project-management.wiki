@@ -21,6 +21,8 @@ This page describes the representation of mappings in AgroPortal. To manipulate 
 
 ![Mappings representation](https://github.com/agroportal/documentation/blob/master/diagrams/png/4store_bioportal_mappings_architecture.png) 
 
+[Full screen diagram](https://raw.githubusercontent.com/agroportal/documentation/master/diagrams/png/4store_bioportal_mappings_architecture.png)
+
 ### Examples of mapping representation
 
 (Remark: the triple store still use the purl.bioontology.org domain, although this is the AgroPortal triple store. This might change one day)
@@ -183,6 +185,8 @@ As of now, please refer to Section 6.9 of http://www.lirmm.fr/~jonquet/publicati
 
 ![Mappings representation with interportal and external mappings]
 (https://github.com/agroportal/documentation/blob/master/diagrams/png/4store_bioportal_mappings_architecture_with_external.png)
+
+[Full screen diagram](https://raw.githubusercontent.com/agroportal/documentation/master/diagrams/png/4store_bioportal_mappings_architecture_with_external.png)
 
 ### Added class
 
