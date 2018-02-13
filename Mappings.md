@@ -19,7 +19,7 @@ This page describes the representation of mappings in AgroPortal. To manipulate 
 * Relations used to get mappings are in red
 * Modicication to store interportal and external mappings (i.e., mappings with only one concept in AgroPortal) are in green. 
 
-[Mappings representation](https://github.com/agroportal/documentation/blob/master/diagrams/png/4store_bioportal_mappings_architecture.png) 
+![Mappings representation](https://github.com/agroportal/documentation/blob/master/diagrams/png/4store_bioportal_mappings_architecture.png) 
 
 ### Examples of mapping representation
 
@@ -181,7 +181,7 @@ To store inter-portal (between AgroPortal and another BioPortal appliance) and e
 
 As of now, please refer to Section 6.9 of http://www.lirmm.fr/~jonquet/publications/documents/Article_WIMS2016_Reconciliation_Annane.pdf
 
-[Mappings representation with interportal and external mappings]
+![Mappings representation with interportal and external mappings]
 (https://github.com/agroportal/documentation/blob/master/diagrams/png/4store_bioportal_mappings_architecture_with_external.png)
 
 ### Added class
