@@ -12,7 +12,9 @@ This page describes the representation of mappings in AgroPortal. To manipulate 
 
 * **LOOM** - Lexical mappings created between 2 concepts with very similar labels (preferred name). Comparison done after processing the label: removing accents, spaces and special characters. Those mappings are not hard stored, they are generated on-the-fly.
 
-* **CUI** - Created between 2 concepts that have the same CUI (_Concept Unique Identifiers_). The CUI is an unique identifier used by [UMLS](https://www.nlm.nih.gov/research/umls/new_users/online_learning/Meta_005.html). Those mappings are not hard stored, they are generated on-the-fly.
+* **CUI** - Created between 2 concepts that have the same CUI (_Concept Unique Identifiers_). The CUI is an unique identifier used by [UMLS](https://www.nlm.nih.gov/research/umls/new_users/online_learning/Meta_005.html). Those mappings are not hard stored, they are generated on-the-fly. To be explicitly recognized, those mappings need te be defined like this:
+umls:cui """C0940453"""^^xsd:string ;
+with prefix @prefix umls: <http://bioportal.bioontology.org/ontologies/umls/>
 
 Remark:
 ***
