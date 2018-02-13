@@ -236,3 +236,13 @@ Those models are created using the string "class_urns" points to. We parse this 
   }
 }
 ```
+# Other source of information on mappings
+
+BioPortal documentation
+https://bioportal.bioontology.org/help#Viewing_and_editing_mappings
+
+Example code for creating API mappings is at 
+https://github.com/ncbo/ncbo_rest_sample_code/blob/master/java/src/CreateMapping.java 
+
+NCBO documentation  
+https://www.bioontology.org/wiki/index.php/BioPortal_Mappings
