@@ -2,11 +2,11 @@ This page describes the representation of mappings in AgroPortal. To manipulate 
 
 ## Different types of mappings
 
-###Mappings uploaded (and stored within the portal)
+### Mappings uploaded (and stored within the portal)
 
 * **RestBackupMapping** - A mapping added by a user using the REST API (or the UI, which is calling the API to create it). Those mappings are the only mapping relations to be hard stored (materialized) into the triplestore.
 
-###Mappings created (automatically by the portal)
+### Mappings created (automatically by the portal)
 
 * **SameURI** - Created between 2 concepts with the same URI. Those mappings are not hard stored, they are generated on-the-fly.
 
