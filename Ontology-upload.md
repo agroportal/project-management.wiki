@@ -1,4 +1,8 @@
 
+## Ontology upload generic workflow
 
-## Case of ontologies wihtout English labels.
+
+## Special cases
+
+### Case of ontologies wihtout English labels.
 
