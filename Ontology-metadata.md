@@ -24,5 +24,5 @@ If they are actually found in the file, most of the 127 properties of the model 
 
 We are currently working in generalizing this work on ontology metadata to develop an Application Profile and an ontology for metadata: https://github.com/sifrproject/MOD-Ontology. The version 1.2 of MOD has been published at MTSR 2017 conference: http://www.lirmm.fr/~jonquet/publications/documents/Article_MTSR-2017_MOD1.2.pdf This is now discussed within the RDA VSSIG Ontology Metadata Task Group (join us on Slack: https://vocabulary-services.slack.com).
 
-Ontology metadata exportation- AgroPortal 
+Ontology metadata exportation- AgroPortal: 
 To export ontology metadata, click on the “get my data back” button on the right of the ontology “summary” web page. Inconsequent, you could obtain all stored metadata within the portal in RDF/XML, JSON-LD or N-triples syntax. Copy/paste within the original ontology if you would enrich your ontology with more detailed metadata. 
