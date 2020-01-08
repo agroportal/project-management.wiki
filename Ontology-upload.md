@@ -29,6 +29,12 @@ To edit the current submission information (i.e, modification date, etc.), click
 # Create new submission
 To download a new submission of the ontology, click on add submission and specify metadata about the new version. 
 
+# Parse submission
+
+# Get metadata back
+
+# Ontology-based services
+
 ## Special cases
 
 ### Case of ontologies without English labels.
