@@ -33,11 +33,10 @@ To download a new submission of the ontology, click on add submission and specif
 # Parse submission
 
 
+# Ontology-based services
 
 # Get metadata back
 To export ontology metadata, click on the “get my data back” button on the right of the ontology “summary” web page. Inconsequent, you could obtain all stored metadata within the portal in RDF/XML, JSON-LD or N-triples syntax. Copy/paste within the original ontology if you would enrich your ontology with more detailed metadata. 
-
-# Ontology-based services
 
 ## Special cases
 
