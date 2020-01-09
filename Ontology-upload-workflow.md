@@ -33,12 +33,12 @@ To download a new submission of the ontology, click on add submission and specif
 # Parse submission
 
 
-# Ontology-based services
+## Ontology-based services
 
 ## Get metadata back
 To export ontology metadata, click on the “get my data back” button on the right of the ontology “summary” web page. Inconsequent, you could obtain all stored metadata within the portal in RDF/XML, JSON-LD or N-triples syntax. Copy/paste within the original ontology if you would enrich your ontology with more detailed metadata. 
 
 #Special cases
 
-## Case of ontologies without English labels.
+## Case of ontologies without English labels
 In AgroPortal, we consider English as the main language (i.e., English labels are used to display content as well as being indexed for search, annotator and recommender services). Multilingual ontologies (i.e., with labels in multiple languages) are parsed, but only the English content is explicitly used. Non-English monolingual ontologies are attached as “views” of the main ontology that is solely described with metadata (no content). For instance, the French Agroecology Knowledge Management ontology is only described in http://agroportal.lirmm.fr/ontologies/GECO with metadata but has attached a specific view with the real content in French http://agroportal.lirmm.fr/ontologies/GECO-FR.
