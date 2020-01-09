@@ -19,6 +19,7 @@ If an ontology is in french, you have to create an ontology object and create a 
 Note that the administrator(s) of the created ontology automatically receive(s) notifications each time the metadata of the ontology are modified. 
 
 Before submitting an ontology into Agroportal, we recommend checking its syntax and opening it under an ontology editor, for example, Protégé editor. If you submit a non-consistent ontology into AgroPortal then its errors will be detected by the parser and an error message will be displayed when you try to explore the ontology content. Else, the status of the ontology will be “downloaded” and “parsed”. 
+
 It is strongly recommended to use the graphic interface for the creation and editing of an ontology or a submission (e.g. steps described above). 
 
 # Edit/author metadata
@@ -31,7 +32,10 @@ To download a new submission of the ontology, click on add submission and specif
 
 # Parse submission
 
+
+
 # Get metadata back
+To export ontology metadata, click on the “get my data back” button on the right of the ontology “summary” web page. Inconsequent, you could obtain all stored metadata within the portal in RDF/XML, JSON-LD or N-triples syntax. Copy/paste within the original ontology if you would enrich your ontology with more detailed metadata. 
 
 # Ontology-based services
 
