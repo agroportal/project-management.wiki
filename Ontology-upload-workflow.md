@@ -1,5 +1,5 @@
-
 ## Ontology upload generic workflow
+![](https://github.com/agroportal/documentation/blob/master/diagrams/AP%20ontology%20upload%20workflow.png)
 
 For each resource in AgroPortal, two objects are created:
 
