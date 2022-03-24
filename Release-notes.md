@@ -1,4 +1,4 @@
-Starting AgroPortal 2.0, technical release notes will be at: 
+Starting AgroPortal 2.0, technical release notes will be at:
 https://github.com/ontoportal-lirmm/bioportal_web_ui/releases
 
 Earlier release notes and communications, see GDoc: 
